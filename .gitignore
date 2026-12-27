@@ -1,0 +1,8 @@
+.vs/
+x64/
+Debug/
+Release/
+*.user
+test*.csv
+train*.csv
+pred.csv

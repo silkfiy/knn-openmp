@@ -1,0 +1,24 @@
+Num Threads: 1
+Time taken: 22.531163 seconds
+Accuracy: 0.962000
+
+Num Threads: 2
+Time taken: 13.440520 seconds
+Accuracy: 0.962000
+
+Num Threads: 4
+Time taken: 6.425986 seconds
+Accuracy: 0.962000
+
+Num Threads: 8
+Time taken: 4.208803 seconds
+Accuracy: 0.962000
+
+Num Threads: 16
+Time taken: 2.737150 seconds
+Accuracy: 0.962000
+
+Num Threads: 20
+Time taken: 2.652124 seconds
+Accuracy: 0.962000
+

@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/" />
+  <Project Path="kNN.vcxproj" Id="477c22c3-ae02-4645-bc32-2e1d305bbf09" />
+</Solution>
